@@ -1,0 +1,279 @@
+{
+  "styles": [
+    {
+      "id": "isla",
+      "title": "经典工作制服",
+      "family": "工作",
+      "path": "res://assets/character/isla.glb",
+      "compatible": [
+        "stand"
+      ],
+      "sha256": "9968c308b6dc7cb7b2365a6437200dd5d6e571e86ba5bc7ccb9245f0baea75b4"
+    },
+    {
+      "id": "isla_01",
+      "title": "冬季毛呢外套",
+      "family": "冬装",
+      "path": "res://assets/character/isla_01.glb",
+      "compatible": [
+        "stand"
+      ],
+      "sha256": "b644e7037048f2b6557fc98f70af8ca01cf6498d07db6609e90bdeec35c57305"
+    },
+    {
+      "id": "isla_02",
+      "title": "轻便训练服",
+      "family": "训练",
+      "path": "res://assets/character/isla_02.glb",
+      "compatible": [
+        "stand"
+      ],
+      "sha256": "405ec5f960c8a380009e903f7bf122c28e1cdc8e6846a03463c9a31e08c27afd"
+    },
+    {
+      "id": "isla_03",
+      "title": "短袖与便携靴",
+      "family": "日常",
+      "path": "res://assets/character/isla_03.glb",
+      "compatible": [
+        "stand"
+      ],
+      "sha256": "74a40fafc3ae2381a8b74e103708a0b47bfcde092da99e15928920d5f76bb833"
+    },
+    {
+      "id": "isla_ribbon",
+      "title": "杏色开衫裙",
+      "family": "日常",
+      "path": "res://assets/character/isla_ribbon.glb",
+      "compatible": [
+        "reach"
+      ],
+      "sha256": "85c75ea84f984033fda75ebc3f9a36ee6a5eef2ed3c6e061a337daf965299d76"
+    },
+    {
+      "id": "isla_tea",
+      "title": "温室亚麻裙",
+      "family": "花园",
+      "path": "res://assets/character/isla_tea_seated.glb",
+      "compatible": [
+        "sit"
+      ],
+      "support": "isla_tea",
+      "sha256": "1b382a4b7899b31bbd14930a595449d589830d59d0fabb6021464de7714fcd68"
+    },
+    {
+      "id": "isla_stars",
+      "title": "夜航星绣礼服",
+      "family": "礼装",
+      "path": "res://assets/character/isla_stars.glb",
+      "compatible": [
+        "stand"
+      ],
+      "sha256": "ebd816326e2dc9774fd9fd3277d20d642abb688ca04b32a1f9ce025ec2bcb8ae"
+    },
+    {
+      "id": "isla_pier",
+      "title": "海风针织与裙",
+      "family": "海岸",
+      "path": "res://assets/character/isla_pier.glb",
+      "compatible": [
+        "lean"
+      ],
+      "support": "isla_pier",
+      "sha256": "c278a3fb1beaa09a864f3d26ec7f473d038549f6982ba47f4fe4d3d7c336f3ef"
+    },
+    {
+      "id": "isla_studio_candle",
+      "title": "烛影黑丝绒",
+      "family": "摄影棚礼装",
+      "path": "res://assets/character/isla_studio_candle.glb",
+      "compatible": [
+        "stand"
+      ],
+      "cut": "36厘米直身曳裙、方身高腰、窄绒腰封，方领嵌片",
+      "sha256": "2cf969e3bf16a714125c5879f935870dc05ee6ad6a844fa10441a2aee698948e"
+    },
+    {
+      "id": "isla_studio_iris",
+      "title": "鸢尾灯笼裙",
+      "family": "摄影棚礼装",
+      "path": "res://assets/character/isla_studio_iris.glb",
+      "compatible": [
+        "stand"
+      ],
+      "cut": "包裹罗纹花苞裙、独立软束带、四处上抽褶",
+      "sha256": "20906e6cdef9345f75e95b1256568e97f7e2eba2ba1997b841c6c4e2846dab83"
+    },
+    {
+      "id": "isla_studio_brass",
+      "title": "铜光双褶裤",
+      "family": "摄影棚正装",
+      "path": "res://assets/character/isla_studio_brass.glb",
+      "compatible": [
+        "stand"
+      ],
+      "cut": "高腰双褶长裤、暗包边背心、双侧独立裤腿",
+      "sha256": "f2bc6d95adda56c024a16cfdfe1932dd6a85ddd92910527be8e084eea5a05666"
+    },
+    {
+      "id": "isla_studio_halo",
+      "title": "月晕裁片礼衣",
+      "family": "摄影棚礼装",
+      "path": "res://assets/character/isla_studio_halo.glb",
+      "compatible": [
+        "stand"
+      ],
+      "cut": "高到低的不对称双层下摆、肩侧斜扣、分叉副翼",
+      "sha256": "3a14555d273cea91568e890b27373fe7b46de4ae77a8e161d8584da3833ea101"
+    },
+    {
+      "id": "mistral_mackintosh",
+      "title": "风从玻璃边来 · 剪褶短风衣",
+      "family": "春季外套",
+      "key": "isla_mistral",
+      "compatible": [
+        "stand"
+      ],
+      "path": "res://assets/character/isla_mistral.glb",
+      "sha256": "6ff564a391a193df157d80da87cc3ed27d0417c4c7fa8a759bd88a170a382c74",
+      "original": true,
+      "fitting": "多视角站姿；围裙另有经实际台面核验的剪枝立姿",
+      "poses": [
+        "isla_mistral"
+      ]
+    },
+    {
+      "id": "bluehour_knit",
+      "title": "窗里亮一盏灯 · 居家针织",
+      "family": "家居",
+      "key": "isla_homeknit",
+      "compatible": [
+        "stand"
+      ],
+      "path": "res://assets/character/isla_homeknit.glb",
+      "sha256": "20db005ccb90d685f10cbb7caec46615806e099adc8585093f99e49db08b9559",
+      "original": true,
+      "fitting": "多视角站姿；围裙另有经实际台面核验的剪枝立姿",
+      "poses": [
+        "isla_homeknit"
+      ]
+    },
+    {
+      "id": "seaglass_sailor",
+      "title": "借海风 · 灯塔领连衣裙",
+      "family": "夏衣",
+      "key": "isla_sailor",
+      "compatible": [
+        "stand"
+      ],
+      "path": "res://assets/character/isla_sailor.glb",
+      "sha256": "68e03a16de1a0746a2e9d9e305bd56c8e87734d2a6cb94afd15efd9661e2d713",
+      "original": true,
+      "fitting": "多视角站姿；围裙另有经实际台面核验的剪枝立姿",
+      "poses": [
+        "isla_sailor"
+      ]
+    },
+    {
+      "id": "greenhouse_linen_apron",
+      "title": "在薄荷旁 · 园艺围裙",
+      "family": "园艺",
+      "key": "isla_herb_apron",
+      "compatible": [
+        "stand"
+      ],
+      "path": "res://assets/character/isla_herb_apron.glb",
+      "sha256": "8921fa6dd0d45b85bd85a16b943dbacba19e4e79d37391763a344954675ff08b",
+      "original": true,
+      "fitting": "多视角站姿；围裙另有经实际台面核验的剪枝立姿",
+      "poses": [
+        "isla_herb_prune"
+      ]
+    },
+    {
+      "id": "isla_coast_breakwater",
+      "title": "潮雨短罩衣",
+      "family": "海岸防雨",
+      "path": "res://assets/character/isla_coast_breakwater.glb",
+      "compatible": [
+        "stand"
+      ],
+      "support": "",
+      "sha256": "6487f7f25be9cbb845ddb0deb8f457418abd16ce34d63076ca81aed0b7d0035d"
+    },
+    {
+      "id": "isla_coast_gale",
+      "title": "暮潮束带风衣",
+      "family": "暮潮外套",
+      "path": "res://assets/character/isla_coast_gale.glb",
+      "compatible": [
+        "stand"
+      ],
+      "support": "",
+      "sha256": "45269a8711df099bcc0c14907ea57a5d576f77193b37b8def4bae3627b744ac5"
+    },
+    {
+      "id": "isla_coast_lantern",
+      "title": "灯塔斜裁裙",
+      "family": "灯塔亚麻",
+      "path": "res://assets/character/isla_coast_lantern.glb",
+      "compatible": [
+        "stand"
+      ],
+      "support": "",
+      "sha256": "ecf9847d89c3f328a633b93b596d2219e5dbee56ec25a8f73f156759f1f46c41"
+    },
+    {
+      "id": "isla_coast_dock",
+      "title": "系泊工装",
+      "family": "黄昏码头工装",
+      "path": "res://assets/character/isla_coast_dock.glb",
+      "compatible": [
+        "stand"
+      ],
+      "support": "",
+      "sha256": "a5e64d76b5afdffe71134eb1d13a315c1e0943079b99380a2f5df6d63848bfea"
+    },
+    {
+      "id": "v07_archive_blouse",
+      "title": "潮雾档案服",
+      "family": "档案工作服",
+      "path": "res://assets/character/v07_archive_blouse.glb",
+      "compatible": [
+        "stand"
+      ],
+      "sha256": "ae4112b4436a9fd31cd3c89eb9d67253e6f33a27b63d4adb74517b666f51c951"
+    },
+    {
+      "id": "v07_pleated_pinafore",
+      "title": "花影背带裙",
+      "family": "展厅便服",
+      "path": "res://assets/character/v07_pleated_pinafore.glb",
+      "compatible": [
+        "stand"
+      ],
+      "sha256": "aa43f72fb59ee378989368abc69b21917e01ae6ff6f249501a1dec617b72e3b7"
+    },
+    {
+      "id": "v07_reading_knit",
+      "title": "窗边读书装",
+      "family": "家居阅读",
+      "path": "res://assets/character/v07_reading_knit.glb",
+      "compatible": [
+        "stand"
+      ],
+      "sha256": "ac4eed08610096baf25418460b31f631907d03f7fe4fa47efbbc148ddf946e5b"
+    },
+    {
+      "id": "v07_memoir_waistcoat",
+      "title": "光影纪念装",
+      "family": "纪念展套装",
+      "path": "res://assets/character/v07_memoir_waistcoat.glb",
+      "compatible": [
+        "stand"
+      ],
+      "sha256": "db3e59795ea3ca94eba2ccbeabd5dd3c88389657564db0428cd6fc1a324ef233"
+    }
+  ],
+  "tested_styles": 24
+}

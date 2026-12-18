@@ -1,0 +1,53 @@
+{
+  "revision": "V12",
+  "studies": [
+    {
+      "id": "v12_terminal_palms",
+      "title": "终端制服 · 掌心",
+      "outfit": "终端制服",
+      "expression": "温柔微笑",
+      "pose": "掌心",
+      "path": "res://assets/character/v12_pose_palm.glb",
+      "support": "",
+      "geometry_source": "isla",
+      "sha256": "b1d04236681cf76356acec87448f115f12b1bd5343d3608a6069eaeb74e619a9",
+      "pose_source_sha256": "b1d04236681cf76356acec87448f115f12b1bd5343d3608a6069eaeb74e619a9",
+      "kind": "stand",
+      "pose_id": "palm",
+      "face_id": "smile",
+      "baked_face": false
+    },
+    {
+      "id": "v12_sage_pick",
+      "title": "鼠尾草绿 · 拾花",
+      "outfit": "鼠尾草绿",
+      "expression": "认真",
+      "pose": "拾花",
+      "path": "res://assets/character/v12_pose_flower_pick.glb",
+      "support": "",
+      "geometry_source": "isla_herb_apron",
+      "sha256": "11a4dea7f2c8fc930c1d792fb1d541ecf71c9a9a5217e14c17ed4de87d4f74eb",
+      "pose_source_sha256": "11a4dea7f2c8fc930c1d792fb1d541ecf71c9a9a5217e14c17ed4de87d4f74eb",
+      "kind": "stand",
+      "pose_id": "flower_pick",
+      "face_id": "serious",
+      "baked_face": true
+    },
+    {
+      "id": "v12_winter_give",
+      "title": "冬日米白 · 赠花",
+      "outfit": "冬日米白",
+      "expression": "腼腆",
+      "pose": "赠花",
+      "path": "res://assets/character/v12_pose_flower_offer.glb",
+      "support": "",
+      "geometry_source": "isla_01",
+      "sha256": "a328cb74ccde80a69894fc1d43dd0eba87f451ba02bd8e89b2e979080a43e63b",
+      "pose_source_sha256": "a328cb74ccde80a69894fc1d43dd0eba87f451ba02bd8e89b2e979080a43e63b",
+      "kind": "stand",
+      "pose_id": "flower_offer",
+      "face_id": "shy",
+      "baked_face": true
+    }
+  ]
+}

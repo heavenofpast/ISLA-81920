@@ -1,0 +1,58 @@
+{
+  "poses": [
+    {
+      "id": "isla_herb_prune",
+      "title": "在配茶台前剪叶",
+      "path": "res://assets/character/isla_herb_prune.glb",
+      "kind": "reach",
+      "style": "greenhouse_linen_apron",
+      "sha256": "eeba17dbc2b1b48e50872d2bd338ec5d7bc8a282020aa14f92c24a29f285cf6a",
+      "support": ""
+    },
+    {
+      "id": "isla_memory_pause",
+      "title": "停在焰心前",
+      "path": "res://assets/character/isla_memory_pause.glb",
+      "kind": "walk",
+      "style": "isla_03",
+      "support": "",
+      "sha256": "db0f567ccfe9352cca118371e3de9eb0a0b6d5543a92e4ddd05382133f1931cc"
+    },
+    {
+      "id": "isla_mint_study",
+      "title": "低头对照薄荷叶",
+      "path": "res://assets/character/isla_mint_study.glb",
+      "kind": "sit",
+      "style": "isla_03",
+      "support": "isla_writing",
+      "sha256": "1a409c6845a3bc62f3c3e2b73bd924d11aded6f1cbb55361f48801189b422976"
+    },
+    {
+      "id": "isla_tide_view",
+      "title": "托着长椅看海",
+      "path": "res://assets/character/isla_tide_view.glb",
+      "kind": "sit",
+      "style": "isla",
+      "support": "isla_tide",
+      "sha256": "88a2aa52d084e9bbb85f6b39a073637d3f3b2e11f54de476583e654047e8d5fb"
+    },
+    {
+      "id": "isla_offer_archive",
+      "title": "递出一份档案",
+      "path": "res://assets/character/isla_offer_archive.glb",
+      "kind": "reach",
+      "style": "isla",
+      "support": "",
+      "sha256": "57b99dddf0b962eef9f3519f2f06de294bca0a0e6d3423694f6ed0104ba493b7"
+    },
+    {
+      "id": "isla_stargazer_cuff",
+      "title": "在星灯下整理腕带",
+      "path": "res://assets/character/isla_stargazer_cuff.glb",
+      "kind": "reach",
+      "style": "isla_stars",
+      "support": "",
+      "sha256": "e68cd793abe8998c81476b3158856a7691b1187ea1988ed890119440f3e761dd"
+    }
+  ]
+}

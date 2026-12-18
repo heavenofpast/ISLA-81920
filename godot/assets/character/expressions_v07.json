@@ -1,0 +1,15 @@
+{
+  "revision": "G8f-RigD / V11 手部修订",
+  "assets": {
+    "isla_writing_living": {
+      "sha256": "cd1d18c55be736048594befc2d352f5dc3f1d63809a064a797c74c0e1330df77",
+      "clip": "WriteNote",
+      "study": "isla_writing"
+    },
+    "isla_living": {
+      "sha256": "7ebb8094e3c7ab8b098598e8e733e2a8a44a941f84229274be4aadcc13bb20c9",
+      "clip": "PortraitBreath",
+      "study": "isla"
+    }
+  }
+}

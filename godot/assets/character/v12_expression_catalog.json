@@ -1,0 +1,66 @@
+{
+  "revision": "V12",
+  "study_path": "res://assets/character/v12_wardrobe_terminal.glb",
+  "expressions": [
+    {
+      "id": "quiet",
+      "title": "安静",
+      "morph": ""
+    },
+    {
+      "id": "smile",
+      "title": "微笑",
+      "morph": "V12Smile"
+    },
+    {
+      "id": "eyes_smile",
+      "title": "笑眼",
+      "morph": "V12LaughingEyes"
+    },
+    {
+      "id": "shy",
+      "title": "腼腆",
+      "morph": "V12Shy"
+    },
+    {
+      "id": "tear",
+      "title": "泪光",
+      "morph": "V12Tear"
+    },
+    {
+      "id": "joy",
+      "title": "欣喜",
+      "morph": "V12Joy"
+    },
+    {
+      "id": "surprise",
+      "title": "惊讶",
+      "morph": "V12Surprise"
+    },
+    {
+      "id": "serious",
+      "title": "认真",
+      "morph": "V12Resolve"
+    },
+    {
+      "id": "closed",
+      "title": "闭目",
+      "morph": "V12Closed"
+    },
+    {
+      "id": "thought",
+      "title": "沉思",
+      "morph": "V12Thinking"
+    },
+    {
+      "id": "playful",
+      "title": "俏皮",
+      "morph": "V12Playful"
+    },
+    {
+      "id": "gentle",
+      "title": "温柔",
+      "morph": "V12Gentle"
+    }
+  ]
+}

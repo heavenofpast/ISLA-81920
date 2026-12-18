@@ -1,0 +1,93 @@
+{
+  "revision": "V12",
+  "outfits": [
+    {
+      "id": "terminal",
+      "title": "终端制服",
+      "path": "res://assets/character/v12_wardrobe_terminal.glb",
+      "kind": "stand",
+      "support": "",
+      "cut": "经典制服",
+      "about": "高腰腰带、立领、橙色拼边和独立工作袖",
+      "source_model": "isla",
+      "sha256": "08096077d27573628dac5e38c5c63c70a459ca47e2f7b25b38bcc4c95a5660b8"
+    },
+    {
+      "id": "winter",
+      "title": "冬日米白",
+      "path": "res://assets/character/v12_wardrobe_winter.glb",
+      "kind": "stand",
+      "support": "",
+      "cut": "冬季毛呢外套",
+      "about": "重叠前襟、翻领、双排扣和美利奴围巾",
+      "source_model": "isla_01",
+      "sha256": "41c8af1d63936a113c114a869ef9f306420a041ebf30f9a0e2350a1102101993"
+    },
+    {
+      "id": "dayflower",
+      "title": "白昼花裙",
+      "path": "res://assets/character/v12_wardrobe_dayflower.glb",
+      "kind": "stand",
+      "support": "",
+      "cut": "独立六片裙与新花饰",
+      "about": "六片斜裁亚麻裙、斜门襟、裙边三簇白花",
+      "source_model": "isla_coast_lantern",
+      "sha256": "c4197944433eef1d42edadf94005ed3770ce10bac2239eb0314021ab4eac8b0b"
+    },
+    {
+      "id": "berry",
+      "title": "莓果外套",
+      "path": "res://assets/character/v12_wardrobe_berry.glb",
+      "kind": "stand",
+      "support": "",
+      "cut": "短风衣及长裤",
+      "about": "后幅防雨覆片、短翻领和直筒裤",
+      "source_model": "isla_mistral",
+      "sha256": "7d2631389f87be1ab8a60d19c554d3208cf1151da5c1a65fb7d039f38470e014"
+    },
+    {
+      "id": "sky",
+      "title": "晴空蓝裙",
+      "path": "res://assets/character/v12_wardrobe_sky.glb",
+      "kind": "stand",
+      "support": "",
+      "cut": "翻领与八片裙",
+      "about": "双道水手领、折袖和八片喇叭裙",
+      "source_model": "isla_sailor",
+      "sha256": "ae14b228600e7e8699d6d6a630626eab7ae52d56da4e2ce948956e3aafea979b"
+    },
+    {
+      "id": "sage",
+      "title": "鼠尾草绿",
+      "path": "res://assets/character/v12_wardrobe_sage.glb",
+      "kind": "stand",
+      "support": "",
+      "cut": "园艺围裙",
+      "about": "打褶内裙、交叉背带和园艺胸袋",
+      "source_model": "isla_herb_apron",
+      "sha256": "5d3f7ab8a9bde96dd7dde7b015030ebcd4dd4a31a700b5b20b3c21c32f3c63ec"
+    },
+    {
+      "id": "stars",
+      "title": "星夜礼装",
+      "path": "res://assets/character/v12_wardrobe_stars.glb",
+      "kind": "stand",
+      "support": "",
+      "cut": "夜航礼装",
+      "about": "六片丝绒、月牙胸饰和不对称盖裙",
+      "source_model": "isla_stars",
+      "sha256": "521577098fc008f12ad4b014780413ec3ddc7025723d80febf01e9e8ba34d276"
+    },
+    {
+      "id": "wisteria",
+      "title": "藤色衬衣",
+      "path": "res://assets/character/v12_wardrobe_wisteria.glb",
+      "kind": "stand",
+      "support": "",
+      "cut": "斜襟衬衣",
+      "about": "斜搭衬衣前片、掩扣、翻领和窄裙",
+      "source_model": "v07_archive_blouse",
+      "sha256": "f5b9aa225f1fe1cdfdf47fd12a884c1a63cc4d36827ae5e449d4197dce55de4f"
+    }
+  ]
+}
